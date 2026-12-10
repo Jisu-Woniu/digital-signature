@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@fontsource/noto-sans-sc": "^5.3.1",
-    "@fontsource/roboto": "^5.3.0",
+    "@fontsource/roboto": "^5.3.1",
     "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-dialog": "^2.9.0",
     "@vueuse/core": "^15.1.0",
