@@ -32,7 +32,7 @@
     "@mdi/js": "^7.4.47",
     "@tauri-apps/cli": "^2.13.0",
     "@tsconfig/node24": "^24.0.6",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
     "npm-run-all2": "^9.1.0",
