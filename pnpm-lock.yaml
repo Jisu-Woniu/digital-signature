@@ -194,8 +194,8 @@ importers:
         specifier: ^3.5.47
         version: 3.5.47(typescript@6.0.3)
       vuetify:
-        specifier: ^4.3.6
-        version: 4.3.6(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
+        specifier: ^4.4.0
+        version: 4.4.0(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3))
     devDependencies:
       '@iconify-json/ic':
         specifier: ^1.2.4
@@ -1768,8 +1768,8 @@ packages:
       typescript:
         optional: true
 
-  vuetify@4.3.6:
-    resolution: {integrity: sha512-iZiRV0dFwoN2BI5nfWMVULkMoGQkY20YOqDA0GbsP1c1nflqhgmHKbvicu3dOXx+iVp3+u29Mkc6GHm/eLCZVA==}
+  vuetify@4.4.0:
+    resolution: {integrity: sha512-t8xNtOfuvw0qONEiFwSx5PeS1xPkcJNo4DPfu0X7s9DTt/XIkN3Qtd1d1KFHTmziCmgcv2Dih12/guxf3neVzw==}
     peerDependencies:
       typescript: '>=5.4'
       vite-plugin-vuetify: '>=2.1.0'
@@ -3009,7 +3009,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  vuetify@4.3.6(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)):
+  vuetify@4.4.0(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)):
     dependencies:
       '@vuetify/v0': 1.4.0(vue@3.5.47(typescript@6.0.3))
       vue: 3.5.47(typescript@6.0.3)
