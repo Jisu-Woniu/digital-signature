@@ -3,7 +3,7 @@ use pgp::{
     crypto::{hash::HashAlgorithm, sym::SymmetricKeyAlgorithm},
     types::CompressionAlgorithm,
 };
-use rand::thread_rng;
+use rand::rng;
 use smallvec::smallvec;
 
 use crate::Result;
@@ -45,7 +45,7 @@ impl KeyPair {
             .can_sign(true)
             .build()
             .expect("Failed to build secret key parameters")
-            .generate(thread_rng())?;
+            .generate(&mut rng())?;
         let signed_public_key = signed_secret_key.to_public_key();
 
         Ok(KeyPair::from_keys(signed_secret_key, signed_public_key))
