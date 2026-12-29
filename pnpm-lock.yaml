@@ -176,8 +176,8 @@ importers:
   .:
     dependencies:
       '@fontsource/noto-sans-sc':
-        specifier: ^5.3.2
-        version: 5.3.2
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/roboto':
         specifier: ^5.3.1
         version: 5.3.1
@@ -332,8 +332,8 @@ packages:
     peerDependencies:
       postcss-selector-parser: ^7.1.1
 
-  '@fontsource/noto-sans-sc@5.3.2':
-    resolution: {integrity: sha512-xtDKISO6CeW/gY7TlhAl6DGonszf4cxSqUyqeEOev+JjnKyJBVvnGq9ldXCyypcO3np86qI48Y8EYSwQ++sj2w==}
+  '@fontsource/noto-sans-sc@6.0.0':
+    resolution: {integrity: sha512-HyJVloZ6Yl7DPAsL88VKOq8xvoX2Kanx75T0TPty203Eoa8ECWZdmD3taBs8SIhHMJKITpjqMfYoMHu+t4u7Ww==}
 
   '@fontsource/roboto@5.3.1':
     resolution: {integrity: sha512-tkzW42hwQnrcWdr3yjZldgTslD3z9l8z93BE478r/hAWTDKoq4fZR6tgAaGVheYH8j+M/ffa8R8iaDPsau2fyw==}
@@ -1896,7 +1896,7 @@ snapshots:
     dependencies:
       postcss-selector-parser: 7.2.1
 
-  '@fontsource/noto-sans-sc@5.3.2': {}
+  '@fontsource/noto-sans-sc@6.0.0': {}
 
   '@fontsource/roboto@5.3.1': {}
 
